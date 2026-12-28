@@ -117,8 +117,14 @@
     var terms = el("div", "review-terms");
     (r.terms || []).forEach(function (t, idx) {
       var soon = !t.url;
-      var b = el("button", "term-btn term-" + (idx + 1));
-      b.type = "button";
+      var b = el(soon ? "button" : "a", "term-btn term-" + (idx + 1));
+      if (soon) {
+        b.type = "button";
+      } else {
+        b.href = t.url;
+        b.target = "_blank";
+        b.rel = "noopener";
+      }
       b.setAttribute("data-soon", soon ? "true" : "false");
       b.innerHTML =
         "<span>" + esc(t.label) + "</span>" +
@@ -128,8 +134,6 @@
         b.addEventListener("click", function () {
           toast(r.name + " · " + t.label + " — " + C.reviews.soonMessage);
         });
-      } else {
-        b.addEventListener("click", function () { window.open(t.url, "_blank", "noopener"); });
       }
       terms.appendChild(b);
     });

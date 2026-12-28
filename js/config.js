@@ -78,7 +78,11 @@ const CONFIG = {
       { grade: 1, name: "مراجعة الصف الأول",  terms: [ { label: "الترم الأول", url: "" }, { label: "الترم الثاني", url: "" } ] },
       { grade: 2, name: "مراجعة الصف الثاني", terms: [ { label: "الترم الأول", url: "" }, { label: "الترم الثاني", url: "" } ] },
       { grade: 3, name: "مراجعة الصف الثالث", terms: [ { label: "الترم الأول", url: "" }, { label: "الترم الثاني", url: "" } ] },
-      { grade: 4, name: "مراجعة الصف الرابع", terms: [ { label: "الترم الأول", url: "" }, { label: "الترم الثاني", url: "" } ] },
+      { grade: 4, name: "مراجعة الصف الرابع", terms: [
+          { label: "مراجعة العربي النهائية", url: "files/grade-4/arabic-final-review-2027-questions.pdf" },
+          { label: "الترم الأول", url: "" },
+          { label: "الترم الثاني", url: "" }
+        ] },
       { grade: 5, name: "مراجعة الصف الخامس", terms: [ { label: "الترم الأول", url: "" }, { label: "الترم الثاني", url: "" } ] },
       { grade: 6, name: "مراجعة الصف السادس", terms: [ { label: "الترم الأول", url: "" }, { label: "الترم الثاني", url: "" } ] }
     ]
