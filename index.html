@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>منصة ميس منى</title>
+<meta name="description" content="دروس ومراجعات وتدريبات للمرحلة الابتدائية، من الصف الأول إلى السادس.">
+<meta name="theme-color" content="#0F2E6B">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%231D5FD1'/><text x='32' y='45' font-size='38' font-family='sans-serif' font-weight='bold' fill='white' text-anchor='middle'>م</text></svg>">
+</head>
+<body>
+
+<a class="skip-link" href="#grades">تخطَّ إلى المحتوى</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a class="brand" href="#home" aria-label="الصفحة الرئيسية">
+      <span class="brand-mark" id="brandMark">م</span>
+      <span class="brand-name" id="brandName">ميس منى</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="القائمة">☰</button>
+    <nav class="nav" id="mainNav" aria-label="التنقل الرئيسي"></nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- الواجهة -->
+  <section class="hero" id="home">
+    <div class="hero-shape" aria-hidden="true"></div>
+    <div class="container hero-inner">
+      <div class="hero-tiles" id="heroTiles" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <h1 class="hero-title">
+          <span id="heroLine1">تعلّم العربية</span>
+          <span id="heroLine2">باللعب والمرح</span>
+        </h1>
+        <p class="hero-text" id="heroText"></p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#grades" id="heroCtaPrimary">ابدأ التعلم</a>
+          <a class="btn btn-ghost" href="#contact" id="heroCtaSecondary">تواصل معنا</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- الصفوف -->
+  <section class="section section-grades" id="grades">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title" id="gradesTitle"></h2>
+        <p class="section-sub" id="gradesSub"></p>
+      </div>
+      <div class="grades-grid" id="gradesGrid"></div>
+    </div>
+  </section>
+
+  <!-- المراجعات -->
+  <section class="section section-reviews" id="reviews">
+    <div class="container">
+      <div class="section-head section-head-light">
+        <h2 class="section-title" id="reviewsTitle"></h2>
+        <p class="section-sub" id="reviewsSub"></p>
+      </div>
+      <div class="reviews-grid" id="reviewsGrid"></div>
+    </div>
+  </section>
+
+  <!-- فيديوهات الشرح -->
+  <section class="section section-videos" id="videos">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title" id="videosTitle"></h2>
+        <p class="section-sub" id="videosSub"></p>
+      </div>
+      <div class="videos-grid" id="videosGrid"></div>
+    </div>
+  </section>
+
+  <!-- اختبر نفسك -->
+  <section class="section section-quiz" id="quiz">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title" id="quizTitle"></h2>
+        <p class="section-sub" id="quizSub"></p>
+      </div>
+      <div class="quiz-card" id="quizCard" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- خدماتنا -->
+  <section class="section section-services" id="services">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title" id="servicesTitle"></h2>
+        <p class="section-sub" id="servicesSub"></p>
+      </div>
+      <div class="services-grid" id="servicesGrid"></div>
+    </div>
+  </section>
+
+  <!-- للمدرسين -->
+  <section class="section section-teachers" id="teachers">
+    <div class="container">
+      <div class="section-head section-head-light">
+        <h2 class="section-title" id="teachersTitle"></h2>
+        <p class="section-sub" id="teachersSub"></p>
+      </div>
+      <div class="teachers-grid" id="teachersGrid"></div>
+      <div class="teachers-cta">
+        <a class="btn btn-whatsapp" id="teachersCta" href="#" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- تواصل معنا -->
+  <section class="section section-contact" id="contact">
+    <div class="contact-shape" aria-hidden="true"></div>
+    <div class="container contact-inner">
+      <h2 class="section-title contact-title" id="contactTitle"></h2>
+      <p class="section-sub" id="contactText"></p>
+      <div class="contact-card">
+        <span class="contact-icon" aria-hidden="true">☎</span>
+        <div>
+          <span class="contact-label" id="contactPhoneLabel"></span>
+          <a class="contact-phone" id="contactPhone" href="#" dir="ltr"></a>
+        </div>
+      </div>
+      <a class="btn btn-whatsapp" id="contactWhatsapp" href="#" target="_blank" rel="noopener">تواصل عبر واتساب</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <span id="footerCopy"></span>
+    <a id="footerCredit" href="#" target="_blank" rel="noopener"></a>
+  </div>
+</footer>
+
+<!-- نافذة الفيديو -->
+<div class="modal" id="videoModal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-body" role="dialog" aria-modal="true" aria-label="مشاهدة الفيديو">
+    <button class="modal-close" type="button" data-close aria-label="إغلاق">×</button>
+    <div class="video-frame" id="videoFrame"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
